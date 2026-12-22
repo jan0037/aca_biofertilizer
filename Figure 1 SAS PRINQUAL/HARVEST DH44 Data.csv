@@ -1,0 +1,449 @@
+﻿HarvestMonth,Location,Plot,Treatment ,Height,Height.in,DryMass,GreenMass
+July,Loachapoka,1,DH44,11.54,4.543307087,41.6,118
+July,Loachapoka,2,DH44,14.71,5.791338583,31.4,77.3
+July,Loachapoka,3,DH44,15.66,6.165354331,18.2,52.3
+July,Loachapoka,4,DH44,14.5,5.708661417,47.6,130.4
+August,Loachapoka,1,DH44,13.335,5.25,18,63.2
+August,Loachapoka,2,DH44,15.0368,5.92,10,30.7
+August,Loachapoka,3,DH44,15.0368,5.92,20,73.8
+August,Loachapoka,4,DH44,15.6718,6.17,41,153.8
+September,Loachapoka,1,DH44,8.255,3.25,11.7,26.8
+September,Loachapoka,2,DH44,12.065,4.75,4.9,11.1
+September,Loachapoka,3,DH44,13.0175,5.125,31.8,64.3
+September,Loachapoka,4,DH44,10.4775,4.125,10.1,21.2
+October,Loachapoka,1,DH44,11.64166667,4.583333335,40.2,144.7
+October,Loachapoka,2,DH44,14.39333333,5.666666665,34.1,129
+October,Loachapoka,3,DH44,12.7,5,53.6,186.5
+October,Loachapoka,4,DH44,11.00666667,4.333333335,16,63.7
+July,EV Pond,1,DH44,36.62,14.41732283,23,216
+July,EV Pond,2,DH44,34.82,13.70866142,30.5,130
+July,EV Pond,3,DH44,35.77,14.08267717,62.5,181.5
+July,EV Pond,4,DH44,28.58,11.2519685,47,130.5
+August,EV Pond,1,DH44,31.0134,12.21,34.9,116.1
+August,EV Pond,2,DH44,28.575,11.25,32,94.5
+August,EV Pond,3,DH44,36.0934,14.21,44.4,138.4
+August,EV Pond,4,DH44,30.2768,11.92,41.2,139.5
+September,EV Pond,1,DH44,15.24,6,12.1,68.1
+September,EV Pond,2,DH44,25.4,10,24.1,98.6
+September,EV Pond,3,DH44,26.3525,10.375,17,58.2
+September,EV Pond,4,DH44,21.2725,8.375,12.5,65.1
+October,EV Pond,1,DH44,15.66333333,6.166666665,14.6,68.1
+October,EV Pond,2,DH44,19.89666667,7.833333335,11.7,49.4
+October,EV Pond,3,DH44,18.62666667,7.333333335,25.5,115.4
+October,EV Pond,4,DH44,23.07166667,9.083333335,34.1,145.4
+July,EV Gate,1,DH44,25.4,10,20.3,89.2
+July,EV Gate,2,DH44,25.4,10,13.9,66.3
+July,EV Gate,3,DH44,43.18,17,29.8,174.5
+July,EV Gate,4,DH44,36.83,14.5,61.3,261.3
+August,EV Gate,1,DH44,21.1582,8.33,24.3,77.1
+August,EV Gate,2,DH44,21.0566,8.29,23.5,86.4
+August,EV Gate,3,DH44,35.7632,14.08,16.8,59.6
+August,EV Gate,4,DH44,35.3568,13.92,28.1,122.2
+September,EV Gate,1,DH44,22.96583333,9.041666665,7.1,23.5
+September,EV Gate,2,DH44,22.5425,8.875,8.6,32.2
+September,EV Gate,3,DH44,25.4,10,6.6,28.2
+September,EV Gate,4,DH44,18.83833333,7.416666665,5.3,23.4
+October,EV Gate,1,DH44,21.37833333,8.416666665,14.3,59.1
+October,EV Gate,2,DH44,20.74333333,8.166666665,12.6,52.6
+October,EV Gate,3,DH44,22.225,8.75,10.3,46.4
+October,EV Gate,4,DH44,21.59,8.5,7.5,33.5
+July,Beasley,1,DH44,17.4625,6.875,7.9,19
+July,Beasley,2,DH44,21.3783333,8.416666654,17.1,41.5
+July,Beasley,3,DH44,18.7325,7.375,16.6,40.5
+July,Beasley,4,DH44,19.3675,7.625,22.7,58.9
+August,Beasley,1,DH44,25.1968,9.92,21.9,79.6
+August,Beasley,2,DH44,23.495,9.25,16.9,64
+August,Beasley,3,DH44,30.9118,12.17,34.4,121.9
+August,Beasley,4,DH44,22.4282,8.83,29.2,105.1
+September,Beasley,1,DH44,20.5232,8.08,9,24.3
+September,Beasley,2,DH44,15.7734,6.21,4,11.1
+September,Beasley,3,DH44,19.2532,7.58,18,56
+September,Beasley,4,DH44,17.0434,6.71,6.3,18.1
+October,Beasley,1,DH44,12.2682,4.83,19,61.7
+October,Beasley,2,DH44,12.4968,4.92,15.2,48.9
+October,Beasley,3,DH44,15.24,6,26.4,86.9
+October,Beasley,4,DH44,11.2268,4.42,24.6,89.8
+July,Quarry,1,DH44,19.47333333,7.666666665,15.5,70.2
+July,Quarry,2,DH44,17.145,6.75,9.5,34.4
+July,Quarry,3,DH44,21.37833333,8.416666665,14.6,55.2
+July,Quarry,4,DH44,20.955,8.25,16.8,68.9
+August,Quarry,1,DH44,17.9832,7.08,18,65.4
+August,Quarry,2,DH44,15.24,6,13,43
+August,Quarry,3,DH44,27.8384,10.96,28.2,106.3
+August,Quarry,4,DH44,21.1582,8.33,28.9,110.3
+September,Quarry,1,DH44,12.065,4.75,5.7,15.7
+September,Quarry,2,DH44,13.335,5.25,23.8,68.4
+September,Quarry,3,DH44,18.6182,7.33,29,86.4
+September,Quarry,4,DH44,15.4432,6.08,32.8,88.2
+October,Quarry,1,DH44,7.9375,3.125,21.1,49.8
+October,Quarry,2,DH44,10.16,4,18.5,42
+October,Quarry,3,DH44,10.795,4.25,22.2,51.5
+October,Quarry,4,DH44,10.4775,4.125,28.5,62.8
+July,Sandhill,1,DH44,38.21853333,15.04666667,38,136.5
+July,Sandhill,2,DH44,36.94006667,14.54333333,36.5,125.4
+July,Sandhill,3,DH44,36.83,14.5,28,96.4
+July,Sandhill,4,DH44,37.04166667,14.58333333,34.5,116.5
+August,Sandhill,1,DH44,35.8902,14.13,28.5,70.6
+August,Sandhill,2,DH44,34.7218,13.67,29,76.2
+August,Sandhill,3,DH44,36.3982,14.33,24.9,62.9
+August,Sandhill,4,DH44,40.005,15.75,19.2,47.1
+September,Sandhill,1,DH44,28.575,11.25,24.7,78.2
+September,Sandhill,2,DH44,24.765,9.75,24,71.3
+September,Sandhill,3,DH44,27.09333333,10.66666667,8.4,24.4
+September,Sandhill,4,DH44,26.24666667,10.33333333,16.4,46.1
+October,Sandhill,1,DH44,21.2725,8.375,18.6,48.4
+October,Sandhill,2,DH44,18.7325,7.375,18.8,47.5
+October,Sandhill,3,DH44,20.955,8.25,16.5,41.5
+October,Sandhill,4,DH44,20.0025,7.875,20.4,49.2
+July,B&S,1,DH44,22.86,9,21.5,73.7
+July,B&S,2,DH44,25.08673333,9.876666665,27.7,97
+July,B&S,3,DH44,23.495,9.25,27.3,97
+July,B&S,4,DH44,25.18833333,9.916666665,24.2,84.9
+August,B&S,1,DH44,16.7132,6.58,9,22.1
+August,B&S,2,DH44,21.2852,8.38,28,77.6
+August,B&S,3,DH44,19.05,7.5,18.1,49
+August,B&S,4,DH44,18.6182,7.33,19,53.1
+September,B&S,1,DH44,15.45166667,6.083333335,20.1,64.8
+September,B&S,2,DH44,13.335,5.25,10.7,34.7
+September,B&S,3,DH44,13.54666667,5.333333335,26.7,88.7
+September,B&S,4,DH44,12.065,4.75,23.9,79.2
+October,B&S,1,DH44,10.5918,4.17,26.3,73.7
+October,B&S,2,DH44,12.7,5,27.1,74.2
+October,B&S,3,DH44,13.335,5.25,35.1,118.6
+October,B&S,4,DH44,12.065,4.75,29.2,90.9
+July,Loachapoka,5,DH44+Fertilizer,15.66,6.165354331,33,97.9
+July,Loachapoka,6,DH44+Fertilizer,16.4,6.456692913,37.4,104
+July,Loachapoka,7,DH44+Fertilizer,15.66,6.165354331,34.8,93.4
+July,Loachapoka,8,DH44+Fertilizer,14.39,5.665354331,13.3,41.6
+August,Loachapoka,5,DH44+Fertilizer,17.3482,6.83,43,151.8
+August,Loachapoka,6,DH44+Fertilizer,17.5768,6.92,16.5,60.3
+August,Loachapoka,7,DH44+Fertilizer,14.9352,5.88,35.5,141.4
+August,Loachapoka,8,DH44+Fertilizer,17.78,7,23.5,93.4
+September,Loachapoka,5,DH44+Fertilizer,12.7,5,31.8,76.2
+September,Loachapoka,6,DH44+Fertilizer,17.145,6.75,25.5,57.5
+September,Loachapoka,7,DH44+Fertilizer,10.795,4.25,11.2,23.9
+September,Loachapoka,8,DH44+Fertilizer,11.43,4.5,10.1,23.4
+October,Loachapoka,5,DH44+Fertilizer,13.54666667,5.333333335,19.5,74.7
+October,Loachapoka,6,DH44+Fertilizer,15.24,6,28.3,105.9
+October,Loachapoka,7,DH44+Fertilizer,13.75833333,5.416666665,47.4,178
+October,Loachapoka,8,DH44+Fertilizer,13.6525,5.375,24.7,103.1
+July,EV Pond,5,DH44+Fertilizer,46.14,18.16535433,44,253
+July,EV Pond,6,DH44+Fertilizer,30.06,11.83464567,34.5,129.5
+July,EV Pond,7,DH44+Fertilizer,34.82,13.70866142,46.5,165.5
+July,EV Pond,8,DH44+Fertilizer,34.71,13.66535433,22.5,66.5
+August,EV Pond,5,DH44+Fertilizer,30.48,12,23.1,77.8
+August,EV Pond,6,DH44+Fertilizer,37.2618,14.67,45.2,143
+August,EV Pond,7,DH44+Fertilizer,32.0802,12.63,32.2,87.9
+August,EV Pond,8,DH44+Fertilizer,34.29,13.5,34.5,108.6
+September,EV Pond,5,DH44+Fertilizer,19.3675,7.625,3.3,17.9
+September,EV Pond,6,DH44+Fertilizer,23.8125,9.375,12.1,49.2
+September,EV Pond,7,DH44+Fertilizer,21.59,8.5,18.4,82.6
+September,EV Pond,8,DH44+Fertilizer,21.2725,8.375,9.2,40.1
+October,EV Pond,5,DH44+Fertilizer,13.54666667,5.333333335,4.6,22.4
+October,EV Pond,6,DH44+Fertilizer,22.64833333,8.916666665,12.9,58.2
+October,EV Pond,7,DH44+Fertilizer,19.26166667,7.583333335,6.9,26.8
+October,EV Pond,8,DH44+Fertilizer,20.32,8,19.9,83
+July,EV Gate,5,DH44+Fertilizer,26.99,10.62598425,24.1,91.5
+July,EV Gate,6,DH44+Fertilizer,23.92,9.417322835,61.3,144.1
+July,EV Gate,7,DH44+Fertilizer,32.6,12.83464567,71,143.2
+July,EV Gate,8,DH44+Fertilizer,33.23,13.08267717,36.8,188.8
+August,EV Gate,5,DH44+Fertilizer,27.305,10.75,18.8,59.7
+August,EV Gate,6,DH44+Fertilizer,21.2852,8.38,24.3,103.2
+August,EV Gate,7,DH44+Fertilizer,20.5232,8.08,17.5,68.1
+August,EV Gate,8,DH44+Fertilizer,25.1968,9.92,19.9,82.5
+September,EV Gate,5,DH44+Fertilizer,25.0825,9.875,17.4,58.9
+September,EV Gate,6,DH44+Fertilizer,13.12333333,5.166666665,14,48.3
+September,EV Gate,7,DH44+Fertilizer,15.66333333,6.166666665,13.5,83.2
+September,EV Gate,8,DH44+Fertilizer,20.10833333,7.916666665,8.3,36.7
+October,EV Gate,5,DH44+Fertilizer,19.05,7.5,27.2,115.8
+October,EV Gate,6,DH44+Fertilizer,12.7,5,25.3,104.1
+October,EV Gate,7,DH44+Fertilizer,14.81666667,5.833333335,3.7,14.8
+October,EV Gate,8,DH44+Fertilizer,17.56833333,6.916666665,36.6,161
+July,Beasley,5,DH44+Fertilizer,20.955,8.25,17.8,46
+July,Beasley,6,DH44+Fertilizer,17.2508333,6.791666654,19,52.2
+July,Beasley,7,DH44+Fertilizer,19.5791667,7.708333346,29,75.5
+July,Beasley,8,DH44+Fertilizer,20.0025,7.875,20.7,51
+August,Beasley,5,DH44+Fertilizer,30.0482,11.83,35.3,122.1
+August,Beasley,6,DH44+Fertilizer,24.13,9.5,28.1,102.9
+August,Beasley,7,DH44+Fertilizer,25.5016,10.04,28.7,104.5
+August,Beasley,8,DH44+Fertilizer,24.5618,9.67,29.4,107.5
+September,Beasley,5,DH44+Fertilizer,20.8534,8.21,3.4,9
+September,Beasley,6,DH44+Fertilizer,21.1582,8.33,19.7,58.8
+September,Beasley,7,DH44+Fertilizer,17.5768,6.92,4.2,12.8
+September,Beasley,8,DH44+Fertilizer,19.2532,7.58,11.6,35.7
+October,Beasley,5,DH44+Fertilizer,13.1318,5.17,18.6,67.2
+October,Beasley,6,DH44+Fertilizer,12.7,5,29.8,100.4
+October,Beasley,7,DH44+Fertilizer,11.2268,4.42,14.6,53.4
+October,Beasley,8,DH44+Fertilizer,12.7,5,29.1,101.5
+July,Quarry,5,DH44+Fertilizer,16.73013333,6.586666665,19.5,57.1
+July,Quarry,6,DH44+Fertilizer,24.24006667,9.543333335,15.5,60.9
+July,Quarry,7,DH44+Fertilizer,20.10833333,7.916666665,17.7,70.7
+July,Quarry,8,DH44+Fertilizer,24.0284,9.46,49.6,203.3
+August,Quarry,5,DH44+Fertilizer,18.9484,7.46,8.9,31.1
+August,Quarry,6,DH44+Fertilizer,20.6502,8.13,32.7,112.3
+August,Quarry,7,DH44+Fertilizer,20.32,8,47.9,188.8
+August,Quarry,8,DH44+Fertilizer,22.5552,8.88,41.9,160.9
+September,Quarry,5,DH44+Fertilizer,14.8082,5.83,15.2,42.6
+September,Quarry,6,DH44+Fertilizer,19.8882,7.83,7.5,44.8
+September,Quarry,7,DH44+Fertilizer,24.9682,9.83,12.1,39.9
+September,Quarry,8,DH44+Fertilizer,15.24,6,34.6,112.7
+October,Quarry,5,DH44+Fertilizer,11.1125,4.375,27.7,61.5
+October,Quarry,6,DH44+Fertilizer,13.97,5.5,33.4,80.3
+October,Quarry,7,DH44+Fertilizer,19.05,7.5,34,92.3
+October,Quarry,8,DH44+Fertilizer,11.43,4.5,29.3,74.7
+July,Sandhill,5,DH44+Fertilizer,44.77173333,17.62666667,25.5,85.8
+July,Sandhill,6,DH44+Fertilizer,42.86673333,16.87666667,33.5,115.3
+July,Sandhill,7,DH44+Fertilizer,42.02006667,16.54333333,36,129.1
+July,Sandhill,8,DH44+Fertilizer,40.96173333,16.12666667,35.5,119.8
+August,Sandhill,5,DH44+Fertilizer,46.99,18.5,28.9,73
+August,Sandhill,6,DH44+Fertilizer,38.5318,15.17,27.3,72
+August,Sandhill,7,DH44+Fertilizer,36.3982,14.33,20.1,50
+August,Sandhill,8,DH44+Fertilizer,42.9768,16.92,31.9,76.9
+September,Sandhill,5,DH44+Fertilizer,30.05666667,11.83333333,16,48
+September,Sandhill,6,DH44+Fertilizer,26.67,10.5,14.9,47.6
+September,Sandhill,7,DH44+Fertilizer,25.61166667,10.08333333,14.9,46.2
+September,Sandhill,8,DH44+Fertilizer,35.98333333,14.16666667,21.6,68.2
+October,Sandhill,5,DH44+Fertilizer,20.32,8,17.8,44.4
+October,Sandhill,6,DH44+Fertilizer,23.495,9.25,25.4,64.1
+October,Sandhill,7,DH44+Fertilizer,19.685,7.75,27.3,65
+October,Sandhill,8,DH44+Fertilizer,23.495,9.25,39.6,105.1
+July,B&S,5,DH44+Fertilizer,24.97666667,9.833333335,12,40.4
+July,B&S,6,DH44+Fertilizer,24.6634,9.71,24.3,97.7
+July,B&S,7,DH44+Fertilizer,25.51006667,10.04333333,39,138.8
+July,B&S,8,DH44+Fertilizer,22.80073333,8.976666665,15.9,54.1
+August,B&S,5,DH44+Fertilizer,20.32,8,13.5,135.4
+August,B&S,6,DH44+Fertilizer,22.1234,8.71,14.9,38.1
+August,B&S,7,DH44+Fertilizer,22.9616,9.04,23.2,61.6
+August,B&S,8,DH44+Fertilizer,17.78,7,19.2,53.4
+September,B&S,5,DH44+Fertilizer,16.29833333,6.416666665,10.1,32.3
+September,B&S,6,DH44+Fertilizer,14.605,5.75,31.7,101.7
+September,B&S,7,DH44+Fertilizer,13.97,5.5,10.8,34.7
+September,B&S,8,DH44+Fertilizer,12.48833333,4.916666665,19.9,67.4
+October,B&S,5,DH44+Fertilizer,12.9032,5.08,28,78.7
+October,B&S,6,DH44+Fertilizer,15.24,6,34.3,111.2
+October,B&S,7,DH44+Fertilizer,15.0368,5.92,40.5,132.7
+October,B&S,8,DH44+Fertilizer,12.7,5,26.7,91
+July,Loachapoka,9,Fertilizer,19.05,7.5,48.3,134.7
+July,Loachapoka,10,Fertilizer,13.97,5.5,30.6,86.3
+July,Loachapoka,11,Fertilizer,18.31,7.208661417,30.2,94.3
+July,Loachapoka,12,Fertilizer,18.84,7.417322835,40.3,115.3
+August,Loachapoka,9,Fertilizer,19.685,7.75,60.5,264.8
+August,Loachapoka,10,Fertilizer,17.8816,7.04,46,166.6
+August,Loachapoka,11,Fertilizer,20.2184,7.96,23,84.3
+August,Loachapoka,12,Fertilizer,23.6982,9.33,45.5,169.6
+September,Loachapoka,9,Fertilizer,12.065,4.75,5,13.2
+September,Loachapoka,10,Fertilizer,12.7,5,20.4,45.7
+September,Loachapoka,11,Fertilizer,14.605,5.75,20.4,54
+September,Loachapoka,12,Fertilizer,14.605,5.75,27.7,58.6
+October,Loachapoka,9,Fertilizer,19.05,7.5,32.8,130.7
+October,Loachapoka,10,Fertilizer,14.39333333,5.666666665,27.3,109.7
+October,Loachapoka,11,Fertilizer,14.39333333,5.666666665,33.3,135.5
+October,Loachapoka,12,Fertilizer,17.145,6.75,54.5,194.5
+July,EV Pond,9,Fertilizer,39.16,15.41732283,50.5,289.5
+July,EV Pond,10,Fertilizer,36.41,14.33464567,77.5,263
+July,EV Pond,11,Fertilizer,34.71,13.66535433,44,150
+July,EV Pond,12,Fertilizer,36.94,14.54330709,61,186
+August,EV Pond,9,Fertilizer,23.9268,9.42,17,53.5
+August,EV Pond,10,Fertilizer,23.8252,9.38,22.4,72
+August,EV Pond,11,Fertilizer,35.56,14,33.5,112.4
+August,EV Pond,12,Fertilizer,38.1,15,25.5,68.7
+September,EV Pond,9,Fertilizer,21.9075,8.625,16.8,68.8
+September,EV Pond,10,Fertilizer,18.415,7.25,18,73.1
+September,EV Pond,11,Fertilizer,22.86,9,12.8,58.26
+September,EV Pond,12,Fertilizer,26.67,10.5,19,75.7
+October,EV Pond,9,Fertilizer,13.97,5.5,4.9,20
+October,EV Pond,10,Fertilizer,13.75833333,5.416666665,20.5,85.4
+October,EV Pond,11,Fertilizer,17.35666667,6.833333335,28.1,118.1
+October,EV Pond,12,Fertilizer,17.78,7,10.2,45.1
+July,EV Gate,9,Fertilizer,34.71,13.66535433,77.1,164.4
+July,EV Gate,10,Fertilizer,29.21,11.5,11.2,75.5
+July,EV Gate,11,Fertilizer,37.89,14.91732283,113.2,348.5
+July,EV Gate,12,Fertilizer,29.1,11.45669291,106.9,260.5
+August,EV Gate,9,Fertilizer,19.2532,7.58,12.1,46.7
+August,EV Gate,10,Fertilizer,24.4602,9.63,30.8,124.7
+August,EV Gate,11,Fertilizer,28.3718,11.17,29.2,116.1
+August,EV Gate,12,Fertilizer,18.6182,7.33,21.7,79.3
+September,EV Gate,9,Fertilizer,19.89666667,7.833333335,25.2,89
+September,EV Gate,10,Fertilizer,16.29833333,6.416666665,7.8,34.3
+September,EV Gate,11,Fertilizer,15.875,6.25,6.6,34.4
+September,EV Gate,12,Fertilizer,14.81666667,5.833333335,5,30.8
+October,EV Gate,9,Fertilizer,17.35666667,6.833333335,7.5,29.4
+October,EV Gate,10,Fertilizer,14.81666667,5.833333335,19.1,74.2
+October,EV Gate,11,Fertilizer,16.51,6.5,10.8,48.3
+October,EV Gate,12,Fertilizer,14.605,5.75,5.2,22.7
+July,Beasley,9,Fertilizer,23.9183333,9.416666654,30.4,76
+July,Beasley,10,Fertilizer,21.8016667,8.583333346,23.9,65
+July,Beasley,11,Fertilizer,20.5316667,8.083333346,26.9,75
+July,Beasley,12,Fertilizer,22.7541667,8.958333346,29,77
+August,Beasley,9,Fertilizer,24.5618,9.67,31.5,117.3
+August,Beasley,10,Fertilizer,33.8582,13.33,48.7,171.1
+August,Beasley,11,Fertilizer,34.8234,13.71,61.6,218.1
+August,Beasley,12,Fertilizer,29.9466,11.79,47.5,166
+September,Beasley,9,Fertilizer,19.685,7.75,19.4,61.9
+September,Beasley,10,Fertilizer,20.7518,8.17,12.7,42.5
+September,Beasley,11,Fertilizer,25.4,10,14.8,59.1
+September,Beasley,12,Fertilizer,22.86,9,14.7,48.4
+October,Beasley,9,Fertilizer,13.97,5.5,22,76.3
+October,Beasley,10,Fertilizer,15.24,6,28.9,114.1
+October,Beasley,11,Fertilizer,14.1732,5.58,40,137.3
+October,Beasley,12,Fertilizer,15.4432,6.08,41.1,149.1
+July,Quarry,9,Fertilizer,21.16666667,8.333333335,20.9,81.8
+July,Quarry,10,Fertilizer,21.37833333,8.416666665,49.4,193.9
+July,Quarry,11,Fertilizer,23.91833333,9.416666665,18.4,71.1
+July,Quarry,12,Fertilizer,28.15166667,11.08333333,41.1,165.1
+August,Quarry,9,Fertilizer,19.4818,7.67,20.9,70.7
+August,Quarry,10,Fertilizer,22.1234,8.71,41.1,151.2
+August,Quarry,11,Fertilizer,20.8534,8.21,36.7,144.3
+August,Quarry,12,Fertilizer,24.9682,9.83,26.5,102
+September,Quarry,9,Fertilizer,15.24,6,32.7,97.7
+September,Quarry,10,Fertilizer,14.4018,5.67,10.3,30.5
+September,Quarry,11,Fertilizer,15.0368,5.92,29,92.1
+September,Quarry,12,Fertilizer,17.9832,7.08,14,52.8
+October,Quarry,9,Fertilizer,9.525,3.75,29.3,63
+October,Quarry,10,Fertilizer,13.0175,5.125,27.5,67.3
+October,Quarry,11,Fertilizer,13.0175,5.125,30.2,78.3
+October,Quarry,12,Fertilizer,22.86,9,28.9,76.6
+July,Sandhill,9,Fertilizer,36.195,14.25,28,98.3
+July,Sandhill,10,Fertilizer,38.31166667,15.08333333,35.5,132.4
+July,Sandhill,11,Fertilizer,40.64,16,37,130.4
+July,Sandhill,12,Fertilizer,41.39353333,16.29666667,53,186.4
+August,Sandhill,9,Fertilizer,40.64,16,33.6,83
+August,Sandhill,10,Fertilizer,35.0266,13.79,22.8,56.9
+August,Sandhill,11,Fertilizer,41.275,16.25,18.9,48.1
+August,Sandhill,12,Fertilizer,39.4716,15.54,26.7,67
+September,Sandhill,9,Fertilizer,26.88166667,10.58333333,31.5,101.5
+September,Sandhill,10,Fertilizer,28.78666667,11.33333333,8,27.9
+September,Sandhill,11,Fertilizer,26.24666667,10.33333333,14.9,51.2
+September,Sandhill,12,Fertilizer,25.18833333,9.916666665,28.3,93.2
+October,Sandhill,9,Fertilizer,21.59,8.5,17.7,45.4
+October,Sandhill,10,Fertilizer,19.05,7.5,23.2,63.1
+October,Sandhill,11,Fertilizer,18.7325,7.375,24.5,65.6
+October,Sandhill,12,Fertilizer,19.05,7.5,34.6,86
+July,B&S,9,Fertilizer,24.24006667,9.543333335,30.3,108.1
+July,B&S,10,Fertilizer,26.78006667,10.54333333,27.4,98.5
+July,B&S,11,Fertilizer,30.16673333,11.87666667,40.5,141.6
+July,B&S,12,Fertilizer,23.60506667,9.293333335,17.5,62.7
+August,B&S,9,Fertilizer,22.0218,8.67,14.7,39.7
+August,B&S,10,Fertilizer,19.685,7.75,20.9,56.9
+August,B&S,11,Fertilizer,23.1902,9.13,25.4,67.2
+August,B&S,12,Fertilizer,18.7452,7.38,7.9,21.2
+September,B&S,9,Fertilizer,14.18166667,5.583333335,18.4,58.1
+September,B&S,10,Fertilizer,16.93333333,6.666666665,12.3,43.8
+September,B&S,11,Fertilizer,16.29833333,6.416666665,36.1,115.9
+September,B&S,12,Fertilizer,12.27666667,4.833333335,9,31.7
+October,B&S,9,Fertilizer,14.4018,5.67,36.5,120.2
+October,B&S,10,Fertilizer,17.145,6.75,33.4,100.6
+October,B&S,11,Fertilizer,15.875,6.25,30.1,94
+October,B&S,12,Fertilizer,13.7668,5.42,35.4,120.2
+July,Loachapoka,13,Untreated,13.97,5.5,20.6,58.4
+July,Loachapoka,14,Untreated,13.55,5.334645669,26.4,80.8
+July,Loachapoka,15,Untreated,15.24,6,12.7,33
+July,Loachapoka,16,Untreated,12.28,4.834645669,40.7,116
+August,Loachapoka,13,Untreated,15.5702,6.13,39,136.7
+August,Loachapoka,14,Untreated,14.5034,5.71,17.5,68.6
+August,Loachapoka,15,Untreated,18.7452,7.38,45,161.9
+August,Loachapoka,16,Untreated,13.1318,5.17,12,41.8
+September,Loachapoka,13,Untreated,11.43,4.5,12.1,28.7
+September,Loachapoka,14,Untreated,11.43,4.5,22.2,48.2
+September,Loachapoka,15,Untreated,16.51,6.5,21.8,52.5
+September,Loachapoka,16,Untreated,11.43,4.5,25.2,53.3
+October,Loachapoka,13,Untreated,12.065,4.75,40.7,151.4
+October,Loachapoka,14,Untreated,11.85333333,4.666666665,44.4,169.8
+October,Loachapoka,15,Untreated,13.97,5.5,34.9,124.7
+October,Loachapoka,16,Untreated,10.58333333,4.166666665,22.1,82
+July,EV Pond,13,Untreated,64.56,25.41732283,74.5,182
+July,EV Pond,14,Untreated,33.87,13.33464567,60.5,187
+July,EV Pond,15,Untreated,29.85,11.7519685,34.5,139
+July,EV Pond,16,Untreated,27.94,11,21,103
+August,EV Pond,13,Untreated,35.2552,13.88,23.9,86.6
+August,EV Pond,14,Untreated,33.4518,13.17,42.3,117.8
+August,EV Pond,15,Untreated,23.5966,9.29,29.7,92.7
+August,EV Pond,16,Untreated,26.035,10.25,38,109.2
+September,EV Pond,13,Untreated,19.3675,7.625,7,30.8
+September,EV Pond,14,Untreated,20.32,8,12.7,55.1
+September,EV Pond,15,Untreated,20.32,8,23.6,127.1
+September,EV Pond,16,Untreated,26.3525,10.375,12,55.5
+October,EV Pond,13,Untreated,17.78,7,11.7,50
+October,EV Pond,14,Untreated,20.74333333,8.166666665,11.8,49.7
+October,EV Pond,15,Untreated,20.10833333,7.916666665,5.8,22.4
+October,EV Pond,16,Untreated,15.24,6,15.7,65.5
+July,EV Gate,13,Untreated,23.28,9.165354331,86,186
+July,EV Gate,14,Untreated,35.98,14.16535433,54.2,125.2
+July,EV Gate,15,Untreated,29.42,11.58267717,71.7,153.1
+July,EV Gate,16,Untreated,33.02,13,23.2,78.6
+August,EV Gate,13,Untreated,21.2852,8.38,15.2,59.4
+August,EV Gate,14,Untreated,26.4668,10.42,17.5,73.6
+August,EV Gate,15,Untreated,26.035,10.25,29.7,114.6
+August,EV Gate,16,Untreated,16.9418,6.67,20.6,76.6
+September,EV Gate,13,Untreated,21.16666667,8.333333335,7.8,25.6
+September,EV Gate,14,Untreated,14.18166667,5.583333335,15.8,60.9
+September,EV Gate,15,Untreated,15.24,6,16.3,71.8
+September,EV Gate,16,Untreated,14.605,5.75,21.5,101.6
+October,EV Gate,13,Untreated,18.62666667,7.333333335,17.6,79.2
+October,EV Gate,14,Untreated,17.145,6.75,29.6,120.2
+October,EV Gate,15,Untreated,17.78,7,2.6,8
+October,EV Gate,16,Untreated,17.35666667,6.833333335,8.9,35.6
+July,Beasley,13,Untreated,17.78,7,13,30
+July,Beasley,14,Untreated,19.685,7.75,21,55
+July,Beasley,15,Untreated,16.2983333,6.416666654,19.2,45
+July,Beasley,16,Untreated,23.2833333,9.166666654,21.4,56.5
+August,Beasley,13,Untreated,27.1018,10.67,43.3,153.5
+August,Beasley,14,Untreated,31.0134,12.21,36,132.1
+August,Beasley,15,Untreated,23.9268,9.42,24.1,83.2
+August,Beasley,16,Untreated,21.6916,8.54,20.9,72.7
+September,Beasley,13,Untreated,17.4625,6.875,11.5,29.7
+September,Beasley,14,Untreated,18.3134,7.21,19.1,58.9
+September,Beasley,15,Untreated,15.5575,6.125,7.6,21.8
+September,Beasley,16,Untreated,24.2316,9.54,6.5,19.1
+October,Beasley,13,Untreated,9.525,3.75,17.9,62.2
+October,Beasley,14,Untreated,12.2682,4.83,25.9,87
+October,Beasley,15,Untreated,10.3632,4.08,31.4,104.7
+October,Beasley,16,Untreated,12.9032,5.08,29.5,108.8
+July,Quarry,13,Untreated,21.27673333,8.376666665,15.1,54.3
+July,Quarry,14,Untreated,19.26166667,7.583333335,23.9,92.3
+July,Quarry,15,Untreated,22.64833333,8.916666665,16.9,65.2
+July,Quarry,16,Untreated,19.26166667,7.583333335,11.7,43.3
+August,Quarry,13,Untreated,21.7932,8.58,41.8,154
+August,Quarry,14,Untreated,21.3868,8.42,27,99.2
+August,Quarry,15,Untreated,19.5834,7.71,26.1,99.1
+August,Quarry,16,Untreated,20.8534,8.21,25.5,94.3
+September,Quarry,13,Untreated,22.0218,8.67,30.3,80.1
+September,Quarry,14,Untreated,15.6718,6.17,23.6,67.7
+September,Quarry,15,Untreated,12.7,5,11.1,33.7
+September,Quarry,16,Untreated,13.1318,5.17,11,28.1
+October,Quarry,13,Untreated,9.525,3.75,29.5,64.5
+October,Quarry,14,Untreated,9.2075,3.625,26.7,68.3
+October,Quarry,15,Untreated,9.525,3.75,22.8,52.7
+October,Quarry,16,Untreated,7.62,3,18.9,39.8
+July,Sandhill,13,Untreated,28.15166667,11.08333333,35,120.5
+July,Sandhill,14,Untreated,39.05673333,15.37666667,24,81.5
+July,Sandhill,15,Untreated,41.06333333,16.16666667,28.5,97.4
+July,Sandhill,16,Untreated,44.87333333,17.66666667,29,97.6
+August,Sandhill,13,Untreated,38.5318,15.17,27.1,65.8
+August,Sandhill,14,Untreated,38.735,15.25,23.6,59.1
+August,Sandhill,15,Untreated,35.9918,14.17,12.2,27.8
+August,Sandhill,16,Untreated,42.545,16.75,29.1,73.4
+September,Sandhill,13,Untreated,25.61166667,10.08333333,7.5,23.1
+September,Sandhill,14,Untreated,23.70666667,9.333333335,19.6,58.6
+September,Sandhill,15,Untreated,20.74333333,8.166666665,6.1,18.8
+September,Sandhill,16,Untreated,26.88166667,10.58333333,16.6,53.2
+October,Sandhill,13,Untreated,18.7325,7.375,16,39.8
+October,Sandhill,14,Untreated,17.78,7,17.6,46.4
+October,Sandhill,15,Untreated,16.51,6.5,19.3,49.2
+October,Sandhill,16,Untreated,20.955,8.25,23.1,56.9
+July,B&S,13,Untreated,21.80166667,8.583333335,19.6,69.7
+July,B&S,14,Untreated,24.13,9.5,20.2,70
+July,B&S,15,Untreated,27.72833333,10.91666667,29.2,100.9
+July,B&S,16,Untreated,23.07166667,9.083333335,21.9,75.9
+August,B&S,13,Untreated,18.415,7.25,16.9,46.1
+August,B&S,14,Untreated,18.2118,7.17,19.1,51.7
+August,B&S,15,Untreated,18.415,7.25,23.6,63.9
+August,B&S,16,Untreated,18.2118,7.17,15.5,43.6
+September,B&S,13,Untreated,12.91166667,5.083333335,4.6,13.3
+September,B&S,14,Untreated,13.335,5.25,24.2,75
+September,B&S,15,Untreated,13.97,5.5,11.2,39.3
+September,B&S,16,Untreated,12.91166667,5.083333335,6.6,21.1
+October,B&S,13,Untreated,9.525,3.75,30.1,101.2
+October,B&S,14,Untreated,12.4968,4.92,25.1,77.5
+October,B&S,15,Untreated,13.335,5.25,31.4,96.1
+October,B&S,16,Untreated,12.065,4.75,32.8,95.2
